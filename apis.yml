@@ -34,7 +34,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 position: Producing
 access: 3rd-Party
@@ -159,6 +159,14 @@ common:
   url: asyncapi/eliq-webhooks.yml
 - type: AsyncAPI
   url: asyncapi/eliq-notifications-asyncapi.yml
+- type: UsageTerms
+  url: terms/eliq-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/eliq-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/eliq-eligibility.yml
+- type: DataLicense
+  url: data-license/eliq-data-license.yml
 apis:
 - aid: eliq:eliq-advice-api
   name: Eliq Advice API
